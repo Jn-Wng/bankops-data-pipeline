@@ -1,0 +1,62 @@
+[
+    {
+        "incident_id": "INC001",
+        "created_at": "2026-12-10T09:30:00",
+        "resolved_at": "2026-12-10T12:30:00",
+        "channel": "Mobile App",
+        "product": "Transfers",
+        "category": "Failed Transfer",
+        "priority": "High",
+        "status": "Resolved",
+        "description": "Transfer could not be completed",
+        "sla_hours": 4
+    },
+    {
+        "incident_id": "INC002",
+        "created_at": "2026-12-11T10:00:00",
+        "resolved_at": null,
+        "channel": "Online Banking",
+        "product": "Cards",
+        "category": "Payment Rejected",
+        "priority": "Medium",
+        "status": "Pending",
+        "description": "Card payment rejected",
+        "sla_hours": 24
+    },
+    {
+        "incident_id": "INC003",
+        "created_at": "2026-12-12T08:00:00",
+        "resolved_at": "2026-12-12T20:00:00",
+        "channel": "Branch",
+        "product": "Accounts",
+        "category": "Account Access",
+        "priority": "High",
+        "status": "Resolved",
+        "description": "Customer unable to access account",
+        "sla_hours": 8
+    },
+    {
+        "incident_id": "INC004",
+        "created_at": "2026-12-13T11:00:00",
+        "resolved_at": null,
+        "channel": "Mobile App",
+        "product": "Transfers",
+        "category": "Failed Transfer",
+        "priority": "Low",
+        "status": "In Progress",
+        "description": "Transfer pending confirmation",
+        "sla_hours": 48
+    },
+    {
+        "incident_id": "INC005",
+        "created_at": "2026-12-14T14:00:00",
+        "resolved_at": "2026-12-15T16:00:00",
+        "channel": "Online Banking",
+        "product": "Cards",
+        "category": "Payment Rejected",
+        "priority": "High",
+        "status": "Resolved",
+        "description": "Online payment repeatedly rejected",
+        "sla_hours": 24
+    }
+]
