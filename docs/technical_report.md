@@ -40,3 +40,40 @@ para las incidencias que no existen.
 
 Los datos se almacenan inicialmente en JSON y se
 devuelven mediante respuestas HTTP en formato JSON.
+
+## 4. Extracción de datos mediante API REST
+
+Se ha desarrollado un módulo de extracción en Python
+utilizando la librería Requests.
+
+El proceso realiza una petición HTTP GET al endpoint
+/incidents de nuestra API REST.
+
+### Funcionamiento
+
+1. Envío de petición HTTP GET.
+2. Comprobación del código de respuesta.
+3. Conversión de la respuesta JSON a objetos Python.
+4. Validación básica del formato recibido.
+5. Almacenamiento de los datos originales en formato JSON.
+
+### Gestión de errores
+
+Se han incorporado mecanismos para gestionar errores
+de conexión y respuestas HTTP no satisfactorias.
+
+### Almacenamiento
+
+Los datos originales se guardan en:
+
+data/raw/incidents.json
+
+Esta separación permite conservar los datos extraídos
+antes de aplicar las transformaciones posteriores.
+
+### Tecnologías utilizadas
+
+- Python
+- Requests
+- JSON
+- HTTP REST
