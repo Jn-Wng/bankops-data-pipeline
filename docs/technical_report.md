@@ -77,3 +77,94 @@ antes de aplicar las transformaciones posteriores.
 - Requests
 - JSON
 - HTTP REST
+
+
+## 5. Almacenamiento de datos mediante SQL
+
+Se ha implementado una base de datos relacional local utilizando SQLite para almacenar los datos procesados durante la fase ETL.
+
+### Proceso de carga
+
+1. Lectura del archivo CSV procesado mediante Pandas.
+2. Creación de una conexión con SQLite.
+3. Almacenamiento de los registros en la tabla incidents.
+4. Verificación del número de registros insertados mediante una consulta SQL.
+
+### Estructura
+
+- Base de datos: database/bankops.db
+- Tabla: incidents
+- Fuente: data/processed/incidents.csv
+
+### Consultas SQL
+
+Se han realizado consultas para comprobar la integridad de la carga y obtener indicadores básicos:
+
+- Número total de incidencias.
+- Número de incidencias por canal.
+- Tiempo medio de resolución.
+
+### Tecnologías utilizadas
+
+- Python
+- SQLite
+- SQL
+- Pandas
+
+## Visualización y explotación de datos
+
+Se ha desarrollado una aplicación web interactiva
+mediante Streamlit y Plotly.
+
+El dashboard obtiene los datos directamente de
+SQLite mediante consultas SQL.
+
+### Funcionalidades
+
+- Indicadores operativos de gestión de incidencias.
+- Seguimiento de tiempos de resolución.
+- Análisis del incumplimiento de SLA.
+- Visualizaciones interactivas.
+- Filtros por canal, producto y prioridad.
+- Tabla detallada de incidencias.
+
+### Valor de negocio
+
+La solución permite centralizar la información
+y facilita la identificación de problemas operativos
+en los diferentes canales y productos bancarios.
+
+### Limitaciones
+
+Los datos utilizados son sintéticos.
+El análisis de SLA se limita a incidencias resueltas.
+La aplicación se ejecuta en un entorno local.
+
+## Visualización y explotación de datos
+
+Se ha desarrollado una aplicación web interactiva
+mediante Streamlit y Plotly.
+
+El dashboard obtiene los datos directamente de
+SQLite mediante consultas SQL.
+
+### Funcionalidades
+
+- Indicadores operativos de gestión de incidencias.
+- Seguimiento de tiempos de resolución.
+- Análisis del incumplimiento de SLA.
+- Visualizaciones interactivas.
+- Filtros por canal, producto y prioridad.
+- Tabla detallada de incidencias.
+
+### Valor de negocio
+
+La solución permite centralizar la información
+y facilita la identificación de problemas operativos
+en los diferentes canales y productos bancarios.
+
+### Limitaciones
+
+Los datos utilizados son sintéticos.
+El análisis de SLA se limita a incidencias resueltas.
+La aplicación se ejecuta en un entorno local.

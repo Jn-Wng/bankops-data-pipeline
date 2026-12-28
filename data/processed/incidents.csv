@@ -1,0 +1,6 @@
+incident_id,created_at,resolved_at,channel,product,category,priority,status,description,sla_hours,resolution_hours,sla_breached
+INC001,2026-12-10 09:30:00,2026-12-10 12:30:00,Mobile App,Transfers,Failed Transfer,High,Resolved,Transfer could not be completed,4,3.0,False
+INC002,2026-12-11 10:00:00,,Online Banking,Cards,Payment Rejected,Medium,Pending,Card payment rejected,24,,
+INC003,2026-12-12 08:00:00,2026-12-12 20:00:00,Branch,Accounts,Account Access,High,Resolved,Customer unable to access account,8,12.0,True
+INC004,2026-12-13 11:00:00,,Mobile App,Transfers,Failed Transfer,Low,In Progress,Transfer pending confirmation,48,,
+INC005,2026-12-14 14:00:00,2026-12-15 16:00:00,Online Banking,Cards,Payment Rejected,High,Resolved,Online payment repeatedly rejected,24,26.0,True
